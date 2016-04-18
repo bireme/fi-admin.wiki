@@ -1,4 +1,4 @@
-# Permissões para módulo de referências bibliográficas
+# Módulo Referências Bibliográficas
 
 ## Editor LILACS-Express
 * criar registros FONTE das revistas que ele indexa
