@@ -1,8 +1,13 @@
 # Módulo Referências Bibliográficas
 
 ## Editor LILACS-Express
-* criar registros FONTE das revistas que ele indexa
-* criar analíticas das revistas que ele indexa
-* apagar registro de analítica quando status estiver como rascunho
-* apagar registro fonte quando não tem analítica
-* alterar os registros de outros usuários do seu centro cooperante
+* Criar e editar registros FONTE das revistas que ele indexa
+* Criar e editar analíticas das revistas que ele indexa
+* Apagar registro de analítica quando status estiver como rascunho
+* Apagar registro fonte quando não tem analítica
+* Alterar os registros de outros usuários do seu centro cooperante
+
+## Documentalista
+* Criar e editar referências criadas por ele e por usuários do perfil Editor LILACS-Express
+* Publicar a referência em LILACS (status 1)
+* Não pode alterar referências criados por outros usuários
