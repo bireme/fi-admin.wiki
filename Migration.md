@@ -11,7 +11,8 @@
 
 - No arquivo gera_fixtures.sh configurar as variáveis e gerar os jason para migração:
  
-    set environment variables
+    ### set environment variables
+
     **export PK_INCREASE_NUMBER**='16700'
 
       _==>>_ Informação extraída do FI-ADMIN.
