@@ -4,12 +4,13 @@
  No diretório /bases/fiadmin
                             /migration
                                       /<base a ser migrada>
-- No copy_data.sh 
-  Copiar a base do diretório de origem para área de trabalho 
+  Copie os arquivos do diretório direve: para área de trabalho: copy_data.sh, gera_fixtures.sh, direve.cip
+  
+- O script copy_data.sh cria os diretório de entrada (data) e saída (outs) e copia a base do diretório de origem para área de trabalho 
 
-  exemplo: scp transfer@hm01dx:/home/aplicacoes-bvs/enfermagem/bases/direve/online.* .
+  exemplo: scp transfer@hm01dx:/home/aplicacoes-bvs/enfermagem/bases/direve/online.* data/.
 
-- No arquivo gera_fixtures.sh configurar as variáveis e gerar os jason para migração:
+- O arquivo gera_fixtures.sh configurar as variáveis e gerar os jason para migração:
  
     ### set environment variables
 
