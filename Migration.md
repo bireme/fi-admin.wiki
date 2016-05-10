@@ -10,13 +10,10 @@
 
 - No arquivo gera_fixtures.sh configurar as variáveis e gerar os jason para migração:
  
-  "# set environment variables"
-
-  export PK_INCREASE_NUMBER='16700'          ==>> Informação extraída do FI-ADMIN
-
-  Link do serviço que informa o ultimo número somar 100 para utilizar na migração
-
-  http://fi-admin.bvsalud.org/api/event/get_last_id/?format=json
+  # set environment variables
+  export PK_INCREASE_NUMBER='16700'          ==>> Informação extraída do FI-ADMIN.
+  Link do serviço que informa o ultimo número somar 100 para utilizar na migração:
+  - http://fi-admin.bvsalud.org/api/event/get_last_id/?format=json
 
   export FI_USER_ID='84'    # jordana.rabelo ==>> Informação do chamado, mas precisa pegar o número do usuário no FI-ADMIN; 
   Link do serviço que fornece o número do usuário se retornar NOT FOUND pedir para criarem o usuário.
