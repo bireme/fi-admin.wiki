@@ -42,8 +42,13 @@
        _==>>_ Informação do chamado, mas precisa pegar o número do usuário no FI-ADMIN
 
   No servidor silex02
+
   No diretório /home/apps/bvsalud-org/fi-admin-curso
+
   Executar o comando:
+
     source env/bin/activate
-      (env)katia.camilo@silex02:/home/apps/bvsalud-org/fi-admin-curso
+
+      (env)user@silex02:/home/apps/bvsalud-org/fi-admin-curso
+
   no diretório bireme/fixtures criar a pasta da instância que será migrada e copiar os json. 
