@@ -13,22 +13,31 @@
  
     set environment variables
     **export PK_INCREASE_NUMBER**='16700'
+
       _==>>_ Informação extraída do FI-ADMIN.
+
       Link do serviço que informa o ultimo número somar 100 para utilizar na migração:
+
         - http://fi-admin.bvsalud.org/api/event/get_last_id/?format=json
 
     **export FI_USER_ID**='84'    _#_ jordana.rabelo
+
       _==>>_ Informação do chamado, mas precisa pegar o número do usuário no FI-ADMIN; 
+
       Link do serviço que fornece o número do usuário se retornar NOT FOUND pedir para criarem o usuário:
+
         - http://fi-admin.bvsalud.org/api/users/get_user_id/jordana.rabelo/
 
     **export CC_CODE**='BR21.1'
+
       _==>>_ Informação do chamado - verificar no FI-ADMIN
 
     **export FI_CONTENT_TYPE_ID**='19'   _#_ Event
+
       _==>>_ Fixo o código do DirEve
 
     **export FI_THEMATIC_AREA_ID**='20'  _#_ Enfermagem (BR) LISBR26
+
        _==>>_ Informação do chamado, mas precisa pegar o número do usuário no FI-ADMIN
 
   No servidor silex02
