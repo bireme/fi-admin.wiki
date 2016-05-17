@@ -1,6 +1,6 @@
 # FI-ADMIN API
 ## Registros bibliográficos
-### Exportação de registros
+### Exportação 
 
 **endpoint:** http://fi-admin.bvsalud.org/api/bibliographic/
 
@@ -17,7 +17,7 @@ http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 
 
 ## Recursos de Internet
-### Exportação de recursos
+### Exportação 
 
 **endpoint:** http://fi-admin.bvsalud.org/api/resource/
 
@@ -38,7 +38,7 @@ parâmetros:
 * **lang** = idioma
 
 ## Eventos em Saúde
-### Exportação de recursos
+### Exportação
 
 **endpoint:** http://fi-admin.bvsalud.org/api/event/
 
@@ -66,4 +66,23 @@ parâmetros:
 * **fq** = filtro
 * **lang** = idioma
 
+## Multimidia
+### Exportação
 
+**endpoint:** http://fi-admin.bvsalud.org/api/multimedia/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial  
+
+### Pesquisa
+**endpoint:** http://fi-admin.bvsalud.org/api/multimedia/search/
+
+parâmetros:
+
+* **q** = busca
+* **fq** = filtro
+* **start** = hit inicial
+* **lang** = idioma
