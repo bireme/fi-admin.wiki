@@ -6,7 +6,7 @@
 
 parâmetros:
 
-* **status** = (0-LILACS-Express / 1 - Publicado em LILACS)
+* **status** = (0 - LILACS-Express / 1 - Publicado em LILACS)
 * **format** = (xml, json, isis_id)
 * **limit** =  quantidade de registros (0 para todos)
 * **offset** = registro inicial
