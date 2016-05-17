@@ -8,8 +8,8 @@ parâmetros:
 
 * **status** = (0-LILACS-Express / 1 - Publicado em LILACS)
 * **format** = (xml, json, isis_id)
-* **limit** =  quantidade de registros a exportar (0 para todos)
-* **offset** = registro inicial para exportar 
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial
 
 Ex:
 
@@ -24,8 +24,8 @@ http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 parâmetros:
 
 * **format** = (xml / json)
-* **limit** =  quantidade de registros a exportar (0 para todos)
-* **offset** = registro inicial para exportar 
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial 
 
 ### Pesquisa
 **endpoint:** http://fi-admin.bvsalud.org/api/resource/search/
@@ -44,8 +44,8 @@ parâmetros:
 parâmetros:
 
 * **format** = (xml / json)
-* **limit** =  quantidade de registros a exportar (0 para todos)
-* **offset** = registro inicial para exportar 
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial  
 
 ### Pesquisa
 **endpoint:** http://fi-admin.bvsalud.org/api/event/search/
