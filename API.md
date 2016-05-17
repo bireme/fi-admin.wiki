@@ -29,6 +29,7 @@ parâmetros:
 
 ### Pesquisa
 **endpoint:** http://fi-admin.bvsalud.org/api/resource/search/
+
 parâmetros:
 
 * **q** = busca
@@ -49,6 +50,7 @@ parâmetros:
 
 ### Pesquisa
 **endpoint:** http://fi-admin.bvsalud.org/api/event/search/
+
 parâmetros:
 
 * **q** = busca
@@ -58,6 +60,7 @@ parâmetros:
 
 ### Próximos eventos
 **endpoint:** http://fi-admin.bvsalud.org/api/event/next/
+
 parâmetros:
 
 * **fq** = filtro
