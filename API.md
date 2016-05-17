@@ -1,0 +1,66 @@
+# FI-ADMIN API
+## Registros bibliográficos
+### Exportação de registros
+
+**endpoint:** http://fi-admin.bvsalud.org/api/bibliographic/
+
+parâmetros:
+
+* **status** = (0-LILACS-Express / 1 - Publicado em LILACS)
+* **format** = (xml, json, isis_id)
+* **limit** =  quantidade de registros a exportar (0 para todos)
+* **offset** = registro inicial para exportar 
+
+Ex:
+
+http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
+
+
+## Recursos de Internet
+### Exportação de recursos
+
+**endpoint:** http://fi-admin.bvsalud.org/api/resource/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros a exportar (0 para todos)
+* **offset** = registro inicial para exportar 
+
+### Pesquisa
+**endpoint:** http://fi-admin.bvsalud.org/api/resource/search/
+parâmetros:
+
+* **q** = busca
+* **fq** = filtro
+* **start** = hit inicial
+* **lang** = idioma
+
+## Eventos em Saúde
+### Exportação de recursos
+
+**endpoint:** http://fi-admin.bvsalud.org/api/event/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros a exportar (0 para todos)
+* **offset** = registro inicial para exportar 
+
+### Pesquisa
+**endpoint:** http://fi-admin.bvsalud.org/api/event/search/
+parâmetros:
+
+* **q** = busca
+* **fq** = filtro
+* **start** = hit inicial
+* **lang** = idioma
+
+### Próximos eventos
+**endpoint:** http://fi-admin.bvsalud.org/api/event/next/
+parâmetros:
+
+* **fq** = filtro
+* **lang** = idioma
+
+
