@@ -16,6 +16,22 @@ Ex:
 http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 
 
+## Revistas
+### Exportação 
+
+**endpoint:** http://fi-admin.bvsalud.org/api/title/
+
+parâmetros:
+
+* **format** = (xml, json, isis_id)
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial
+
+Ex:
+
+http://fi-admin.bvsalud.org/api/title/?format=isis_id&limit=10
+
+
 ## Recursos de Internet
 ### Exportação 
 
