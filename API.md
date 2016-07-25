@@ -10,6 +10,7 @@ parâmetros:
 * **format** = (xml, json, isis_id)
 * **limit** =  quantidade de registros (0 para todos)
 * **offset** = registro inicial
+* **LILACS_original_id** = identificador LILACS
 
 Ex:
 
