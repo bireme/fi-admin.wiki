@@ -6,6 +6,12 @@ Soluções:
 1 criação de range de IDs no FI-Admin para comportar migração de LILACS => não recomendado por Vinícius
 2 criação de uma tabela ou base em separado de FI-Admin para guardar todos os IDs das bases de origem do registro.
 
+Para operacionalizar a migração sistema será paralisado por um período (definir duração) e acesso ao sistema será bloqueado para usuários.
+
+Para a atualizações, sistema será paralisado fora do horário comercial com bloqueio do sistema e conferência de processamento será realizada no início do dia seguinte à atualização.
+
+Periodicidade não estabelecida, porém estuda-se diária.
+
 Campos que necessitam de revisão por FIR:
 * 18 - Fonte
 * 83 - Resumo
