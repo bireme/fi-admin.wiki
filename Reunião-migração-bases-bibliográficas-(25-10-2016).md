@@ -14,17 +14,14 @@ Para a atualizações, sistema será paralisado fora do horário comercial com b
 
 Periodicidade não estabelecida, porém estuda-se diária.
 
-
-
-## Outras pendências identificadas:
-
 ## Medição de indicadores de acesso no Google Analytics uma vez atualmente é realizada com base no acrônimo/prefixo
 * Em estudo para próximas reuniões
 
 ## Migração de diferentes bases com IDs iguais sendo registros diferentes
+Decisão:
 * Renumerar base unificada
-* Caso Psicologia Argentina
-* Atualmente registros com IDs duplicados são perdidos
+Caso Psicologia Argentina
+Atualmente registros com IDs duplicados são perdidos
 
 ## Definição de quais registros serão migrados para FI-Admin
 * Criar matriz conforme os casos existentes
@@ -34,6 +31,7 @@ Periodicidade não estabelecida, porém estuda-se diária.
 * Cópia de indexação de revistas LILACS/MEDLINE
 * Cópia de registros de revistas LILACS/MEDLINE
 * Há demanda da rede para reuso de dados de revistas MEDLINE que não estão na BVS local (Hanseníase)
+Em estudo para próximas reuniões
 
 ## Verificar Disclaimer
 * Verificar do DSpace e PubMed Central
