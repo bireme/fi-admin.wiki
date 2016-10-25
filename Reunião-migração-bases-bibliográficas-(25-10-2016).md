@@ -1,20 +1,22 @@
 # Migração de LILACS e bases bibliográficas
 
-Problema: duplicação de IDs
+## Duplicação de IDs
 
 Soluções:
-1 criação de range de IDs no FI-Admin para comportar migração de LILACS => não recomendado por Vinícius
-2 criação de uma tabela ou base em separado de FI-Admin para guardar todos os IDs das bases de origem do registro.
+1 Criação de range de IDs no FI-Admin para comportar migração de LILACS => não recomendado por Vinícius
 
-Para operacionalizar a migração sistema será paralisado por um período (definir duração) e acesso ao sistema será bloqueado para usuários.
+2 Criação de uma tabela ou base em separado de FI-Admin para guardar todos os IDs das bases de origem do registro.
 
-Para a atualizações, sistema será paralisado fora do horário comercial com bloqueio do sistema e conferência de processamento será realizada no início do dia seguinte à atualização.
-
-Periodicidade não estabelecida, porém estuda-se diária.
-
-Campos que necessitam de revisão por FIR:
+## Campos que necessitam de revisão por FIR:
 * 18 - Fonte
 * 83 - Resumo
 * 76 - Precodificados
 * 87 - Descritores primários
 * 88 - Descritores secundários
+
+## Atualizações
+Para operacionalizar a migração sistema será paralisado por um período (definir duração) e acesso ao sistema será bloqueado para usuários.
+
+Para a atualizações, sistema será paralisado fora do horário comercial com bloqueio do sistema e conferência de processamento será realizada no início do dia seguinte à atualização.
+
+Periodicidade não estabelecida, porém estuda-se diária.
