@@ -32,7 +32,7 @@ Decisão:
 ## Definição de quais registros serão migrados para FI-Admin
 * Criar matriz conforme os casos existentes
 * Exemplos: SES, Butantã, etc
-**Reunião 08/11/16 às 10h00**
+* **Reunião 08/11/16 às 10h00**
 
 * Criar base para MEDLINE?
 * Cópia de indexação de revistas LILACS/MEDLINE
@@ -43,12 +43,12 @@ Em estudo para próximas reuniões
 ## Medição de indicadores de acesso no Google Analytics uma vez atualmente é realizada com base no acrônimo/prefixo
 * Estatísticas de acesso atuais consideram o acrônimo para identificação de acesso às bases
 * Com novo acrônimo/prefixo, como contar todas os acessos às bases?
-**Reunião 15/11/16 às 10h00**
+* **Reunião 15/11/16 às 10h00**
 
 ## Links de texto completo carregados em LILDBI locais
 * Verificar como será realizado o processo de migração de textos completos publicados nos LILDBI locais 
 * Carregar em files.bvs, junto com arquivos LILACS-Express Editor?
-**Reunião 23/11/16 às 10h00**
+* **Reunião 23/11/16 às 10h00**
 
 ## Verificar Disclaimer
 * Verificar do DSpace e PubMed Central
