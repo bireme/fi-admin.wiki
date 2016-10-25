@@ -3,8 +3,8 @@
 ## Duplicação de IDs
 
 Soluções:
-1. Criação de range de IDs no FI-Admin para comportar migração de LILACS => não recomendado por Vinícius
-2. Criação de uma tabela ou base em separado de FI-Admin para guardar todos os IDs das bases de origem do registro.
+* Criação de range de IDs no FI-Admin para comportar migração de LILACS => não recomendado por Vinícius
+* Criação de uma tabela ou base em separado de FI-Admin para guardar todos os IDs das bases de origem do registro.
 
 ## Campos que necessitam de revisão por FIR:
 * 18 - Fonte
