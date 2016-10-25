@@ -24,7 +24,7 @@ FIR realizando revisão
 
 ## Outras pendências identificadas:
 * Acrônimo/prefixo quando o registro existe em mais de uma base
-** Todos os IDs serão guardados em base/tabela em separado do FI-Admin
+* ** Todos os IDs serão guardados em base/tabela em separado do FI-Admin
 ** Acrónimo a definir
 
 * Medição de indicadores de acesso no Google Analytics uma vez atualmente é realizada com base no acrônimo/prefixo
@@ -41,4 +41,14 @@ FIR realizando revisão
 ** Criar base para MEDLINE?
 *** Cópia de indexação de revistas LILACS/MEDLINE
 *** Cópia de registros de revistas LILACS/MEDLINE
-*** Há demanda da rede para reuso de dados de revistas MEDLINE que não estão na BVS local
+*** Há demanda da rede para reuso de dados de revistas MEDLINE que não estão na BVS local (Hanseníase)
+
+* Verificar Disclaimer
+** Verificar do DSpace e PubMed Central
+** Após, enviar para LEG/OPS
+**Rede será informada após finalização do processo
+
+* Links de texto completo carregados em LILDBI locais
+** Verificar como será realizado o processo de migração de textos completos publicados nos LILDBI locais 
+*** Carregar em files.bvs, junto com arquivos LILACS-Express Editor?
+
