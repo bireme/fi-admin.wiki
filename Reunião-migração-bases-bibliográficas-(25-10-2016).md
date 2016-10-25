@@ -14,6 +14,15 @@ Para a atualizações, sistema será paralisado fora do horário comercial com b
 
 Periodicidade não estabelecida, porém estuda-se diária.
 
+### Campos que necessitam de revisão para migração:
+* 18 - Fonte
+* 83 - Resumo
+* 76 - Precodificados
+* 87 - Descritores primários
+* 88 - Descritores secundários
+
+FIR realizando revisão
+
 ## Migração de diferentes bases com IDs iguais sendo registros diferentes
 Decisão:
 * Renumerar base unificada
@@ -46,11 +55,3 @@ Em estudo para próximas reuniões
 * Após, enviar para LEG/OPS
 * Rede será informada após finalização do processo
 
-## Campos que necessitam de revisão para migração:
-* 18 - Fonte
-* 83 - Resumo
-* 76 - Precodificados
-* 87 - Descritores primários
-* 88 - Descritores secundários
-
-FIR realizando revisão
