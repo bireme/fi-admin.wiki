@@ -17,8 +17,8 @@ Periodicidade não estabelecida, porém estuda-se diária.
 ## Migração de diferentes bases com IDs iguais sendo registros diferentes
 Decisão:
 * Renumerar base unificada
-Caso Psicologia Argentina
-Atualmente registros com IDs duplicados são perdidos
+* Caso Psicologia Argentina
+* Atualmente registros com IDs duplicados são perdidos mas com renumeração situação seria resolvida
 
 ## Definição de quais registros serão migrados para FI-Admin
 * Criar matriz conforme os casos existentes
