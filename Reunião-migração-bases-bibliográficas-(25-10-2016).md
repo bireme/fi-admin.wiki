@@ -16,6 +16,7 @@ Periodicidade não estabelecida, porém estuda-se diária.
 
 ## Medição de indicadores de acesso no Google Analytics uma vez atualmente é realizada com base no acrônimo/prefixo
 * Em estudo para próximas reuniões
+**Reunião 15/11/16 às 10h00**
 
 ## Migração de diferentes bases com IDs iguais sendo registros diferentes
 Decisão:
@@ -26,6 +27,7 @@ Atualmente registros com IDs duplicados são perdidos
 ## Definição de quais registros serão migrados para FI-Admin
 * Criar matriz conforme os casos existentes
 * Exemplos: SES, Butantã, etc
+**Reunião 08/11/16 às 10h00**
 
 * Criar base para MEDLINE?
 * Cópia de indexação de revistas LILACS/MEDLINE
@@ -41,6 +43,7 @@ Em estudo para próximas reuniões
 ## Links de texto completo carregados em LILDBI locais
 * Verificar como será realizado o processo de migração de textos completos publicados nos LILDBI locais 
 * Carregar em files.bvs, junto com arquivos LILACS-Express Editor?
+**Reunião 23/11/16 às 10h00**
 
 ## Campos que necessitam de revisão para migração:
 * 18 - Fonte
