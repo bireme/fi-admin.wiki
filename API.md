@@ -17,7 +17,7 @@ Exs:
 
 http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 
-http://fi-admin.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2017-11-01
+http://fi-admin.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
 
 
 ## Revistas
