@@ -11,7 +11,7 @@ parâmetros:
 * **limit** =  quantidade de registros (0 para todos)
 * **offset** = registro inicial
 * **LILACS_original_id** = identificador LILACS
-* **updated_time** = data de atualização do registros, usar **updated_time__gte** (maior que) ou **updated_time__lte** (menor que) e a data em formato AAAA-MM-DD
+* **updated_time** = data de atualização do registro, usar **updated_time__gte** (maior que) ou **updated_time__lte** (menor que) e a data em formato AAAA-MM-DD
 
 Exs:
 
