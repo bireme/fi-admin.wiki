@@ -13,9 +13,11 @@ parâmetros:
 * **LILACS_original_id** = identificador LILACS
 * **updated_time** = data de atualização do registros, usar **updated_time__gte** (maior que) ou **updated_time__lte** (menor que) e a data em formato AAAA-MM-DD
 
-Ex:
+Exs:
 
 http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
+
+http://fi-admin.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2017-11-01
 
 
 ## Revistas
