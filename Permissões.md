@@ -8,7 +8,7 @@
 * Alterar os registros de outros usuários do seu centro cooperante
 
 ## Documentalista
-* Criar e editar referências criadas por ele e por usuários do seu centro cooperante (com status diferentes de publicado)
+* Criar e editar referências criadas por ele e por usuários do seu centro cooperante (com status de rascunho ou LILACS-Express)
 * Edita referências LILACS-Express
 * Publicar a referência em LILACS (status 1)
 * Não pode alterar referências já publicadas em LILACS (status 1)
