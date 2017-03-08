@@ -12,6 +12,7 @@ parâmetros:
 * **offset** = registro inicial
 * **LILACS_original_id** = identificador LILACS
 * **id** = identificador do registro no fi-admin
+* **indexed_database** = acrónimo da base de dados do campo "indexado em"
 * **updated_time** = data de atualização do registro, usar **updated_time__gte** (maior que) ou **updated_time__lte** (menor que) e a data em formato AAAA-MM-DD
 
 Exs:
@@ -21,6 +22,8 @@ http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 http://fi-admin.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
 
 http://fi-admin.bvsalud.org/api/bibliographic/?format=isis_id&id=831835
+
+http://fi-admin.bvsalud.org/api/bibliographic/?format=isis_id&indexed_database=LILACS
 
 ## Revistas
 ### Exportação 
