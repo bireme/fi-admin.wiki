@@ -1,12 +1,14 @@
-Reunião - 16/11/2017
-Apresentação de mockup de telas
+# Reunião - 16/11/2017
+Apresentação de mockup de telas e follow-up sobre criação do ambiente de testes
 
 Pontos discutidos
-1)Encapsular o tesauro e nele criar acesso a bases de qualificador e descritor
+
+1) Encapsular o tesauro e nele criar acesso a bases de qualificador e descritor
 
 Ao selecionar dar visibilidade a base de qualificador e descritor
-* Pensar em uma maneira de fazer isso
-	
+
+Pensar em uma maneira de fazer isso
+<pre>
 Menu
 - bases 1
 - bases 2
@@ -16,13 +18,12 @@ Menu
 
 	- qualificador
 	- descritor
-
+</pre>
 2) Campos para Identificação única do registro
 Deverão existir 4 campos para armazenamento de ID
 * Mesh UI
 * DeCS UI
-* External UI (quando da importação do DeCS o codigo vira aqui - ficará repetido com
-            o campo DeCS code)
+* External UI (quando da importação do DeCS o codigo vira aqui - ficará repetido com o campo DeCS code)
 * ID sequencial do MySQL
  
 3) Criar data de modificação na Aba 1 (identificação)
