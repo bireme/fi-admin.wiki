@@ -9,4 +9,4 @@
  * [Reunião Processo de Colaboração FI-Admin (29/12/2016)](https://github.com/bireme/fi-admin/wiki/Reuni%C3%A3o-29-12-2016)
  * [Reunião Processo de Controle de qualidade dos registros bibliográficos no FI-Admin (29/12/2016)](https://github.com/bireme/fi-admin/wiki/Reuni%C3%A3o-2-de-29-12-2016)
 
-* [DeCS](https://github.com/bireme/fi-admin/wiki/DeCS)
+* [Tesauro](https://github.com/bireme/fi-admin/wiki/DeCS)
