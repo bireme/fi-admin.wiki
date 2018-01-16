@@ -1,4 +1,5 @@
 * [Requisitos Funcionais](https://github.com/bireme/fi-admin/wiki/tesauro_requisitos_funcionais)
 * [Modelagem de Dados](https://github.com/bireme/fi-admin/wiki/tesauro_modelagem_dados)
+* [Mockups](https://github.com/bireme/fi-admin/wiki/tesauro_mockups)
 * [Reuniões](https://github.com/bireme/fi-admin/wiki/tesauro_reunioes)
 * [Etapas](https://github.com/bireme/fi-admin/wiki/tesauro_etapas)
