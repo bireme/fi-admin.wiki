@@ -1,0 +1,10 @@
+BackLog do Produto (CRUD) - create, retrieve, update, delete
+
+* O usuário deve poder realizar a criação e edição de registro de Descritor
+* O usuário deve poder consultar registro de Descritor através de filtros
+* O usuário deve poder excluir registro de Descritor
+* O usuário deve poder vizualizar relatórios administrativos de Descritor
+* O usuário deve poder realizar a criação e edição de registro de Qualificador
+* O usuário deve poder consultar registro de Qualificador através de filtros
+* O usuário deve poder excluir registro de Qualificador
+* O usuário deve poder vizualizar relatórios administrativos de Qualificador
