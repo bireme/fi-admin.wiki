@@ -3,7 +3,7 @@
 **Requisitos Funcionais**
 * O sistema deve oferecer plataforma Multiusuário: podendo mostrar o mesmo registro ao mesmo tempo, mas não editar ao mesmo tempo.
 * O sistema deve disponibilizar Perfis para operação de Administrador e Editor em todos os idiomas para prover controle para disponibilização pública dos registros.
-* O sistema deve proporcionar a consulta todos para todos os idiomas.
+* O sistema deve proporcionar a consulta para dados de todos os idiomas cadastrados.
 * Todos os nome de campos e descrições do sistema devem seguir o idioma escolhido para navegação na Interface
 
 BackLog do Produto (CRUD) - create, retrieve, update, delete [[(Referente a ETAPA 1) | https://github.com/bireme/fi-admin/wiki/tesauro_etapas]]
