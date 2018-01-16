@@ -34,8 +34,8 @@ BackLog do Produto (CRUD) - create, retrieve, update, delete [[(Referente a ETAP
 - O usuário deve poder vizualizar relatórios administrativos de Descritor
 <pre>
 	* Backlog do sprint    
-	- criar relatório para vizualização de Hierár- criar formulário para criação/edição de Identificação de 
-          Descritor
+	- criar relatório para vizualização de Hierárquico
+        - criar formulário para criação/edição de Identificação de Descritor
         - criar formulário para criação/edição de Descrição de Descritor
         - criar formulário para criação/edição de Categoria hierárquica de Descritor
         - criar formulário para criação/edição de Indexação Prévia de Descritor
@@ -57,7 +57,7 @@ BackLog do Produto (CRUD) - create, retrieve, update, delete [[(Referente a ETAP
 	- criar formulário para criação/edição de Lista de conceitos de Qualificador
 	- criar formulário para criação/edição de Termos de Qualificador
 
-	* crítica do dado (ver campos que precisam de algum tipo de validação)
+	Obs.: crítica do dado (ver campos que precisam de algum tipo de validação)
 </pre>
 
 - O usuário deve poder consultar registro de Qualificador através de filtros
