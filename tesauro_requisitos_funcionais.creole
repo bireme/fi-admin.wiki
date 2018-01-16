@@ -1,6 +1,6 @@
 [[Página anterior|https://github.com/bireme/fi-admin/wiki/tesauro]]
 
-BackLog do Produto (CRUD) - create, retrieve, update, delete [Referente a ETAPA 1]
+BackLog do Produto (CRUD) - create, retrieve, update, delete [[(Referente a ETAPA 1) | https://github.com/bireme/fi-admin/wiki/tesauro_etapas]]
 
 * O usuário deve poder realizar a criação e edição de registro de Descritor
 * O usuário deve poder consultar registro de Descritor através de filtros
