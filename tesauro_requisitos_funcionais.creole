@@ -1,4 +1,4 @@
-BackLog do Produto (CRUD) - create, retrieve, update, delete
+BackLog do Produto (CRUD) - create, retrieve, update, delete [Referente a ETAPA 1]
 
 * O usuário deve poder realizar a criação e edição de registro de Descritor
 * O usuário deve poder consultar registro de Descritor através de filtros
