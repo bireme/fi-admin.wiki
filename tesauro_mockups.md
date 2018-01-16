@@ -1,3 +1,5 @@
+[[Página anterior|https://github.com/bireme/fi-admin/wiki/tesauro]]
+
 **Qualificador**
 - Tela inicial: [[https://github.com/falbrito/fi-admin/blob/beta/docs/thesaurus/1_qualificador_tela1.png]]
 - Aba Identificação: [[https://github.com/falbrito/fi-admin/blob/beta/docs/thesaurus/2_qualificador_form1.png]]
@@ -14,3 +16,4 @@
 - Aba Indexação Prévia: [[https://github.com/falbrito/fi-admin/blob/beta/docs/thesaurus/10_descritor_form4.png]]
 - Aba Termos: [[https://github.com/falbrito/fi-admin/blob/beta/docs/thesaurus/11_descritor_form5.png]]
 
+[[Página anterior|https://github.com/bireme/fi-admin/wiki/tesauro]]
