@@ -3,3 +3,4 @@
 * [Mockups](https://github.com/bireme/fi-admin/wiki/tesauro_mockups)
 * [Reuniões](https://github.com/bireme/fi-admin/wiki/tesauro_reunioes)
 * [Etapas](https://github.com/bireme/fi-admin/wiki/tesauro_etapas)
+* [Documentações / subsídios](https://github.com/bireme/fi-admin/wiki/tesauro_docs)
