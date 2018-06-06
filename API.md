@@ -119,6 +119,7 @@ parâmetros:
 
 parâmetros:
 
+* **status** = (-1 - Rascunho / 1 - Publicado)
 * **format** = (xml / json)
 * **limit** =  quantidade de registros (0 para todos)
 * **offset** = registro inicial  
