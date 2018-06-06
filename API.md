@@ -111,3 +111,26 @@ parâmetros:
 * **fq** = filtro
 * **start** = hit inicial
 * **lang** = idioma
+
+## Recursos Educacionais Abertos
+### Exportação
+
+**endpoint:** http://fi-admin.bvsalud.org/api/oer/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros (0 para todos)
+* **offset** = registro inicial  
+* **cvsp_node** = identificador do nó CVSP
+* **CVSP_resource** = (True / False)
+
+### Pesquisa
+**endpoint:** http://fi-admin.bvsalud.org/api/oer/search/
+
+parâmetros:
+
+* **q** = busca
+* **fq** = filtro
+* **start** = hit inicial
+* **lang** = idioma
