@@ -2,7 +2,7 @@
 ## Registros bibliográficos
 ### Exportação 
 
-**endpoint:** http://fi-admin.bvsalud.org/api/bibliographic/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/bibliographic/
 
 parâmetros:
 
@@ -17,18 +17,18 @@ parâmetros:
 
 Exs:
 
-http://fi-admin.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
+http://fi-admin.data.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 
-http://fi-admin.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
+http://fi-admin.data.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
 
-http://fi-admin.bvsalud.org/api/bibliographic/?format=isis_id&id=831835
+http://fi-admin.data.bvsalud.org/api/bibliographic/?format=isis_id&id=831835
 
-http://fi-admin.bvsalud.org/api/bibliographic/?format=isis_id&indexed_database=LILACS
+http://fi-admin.data.bvsalud.org/api/bibliographic/?format=isis_id&indexed_database=LILACS
 
 ## Revistas
 ### Exportação 
 
-**endpoint:** http://fi-admin.bvsalud.org/api/title/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/title/
 
 parâmetros:
 
@@ -38,13 +38,13 @@ parâmetros:
 
 Ex:
 
-http://fi-admin.bvsalud.org/api/title/?format=isis_id&limit=10
+http://fi-admin.data.bvsalud.org/api/title/?format=isis_id&limit=10
 
 
 ## Recursos de Internet
 ### Exportação 
 
-**endpoint:** http://fi-admin.bvsalud.org/api/resource/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/resource/
 
 parâmetros:
 
@@ -53,7 +53,7 @@ parâmetros:
 * **offset** = registro inicial 
 
 ### Pesquisa
-**endpoint:** http://fi-admin.bvsalud.org/api/resource/search/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/resource/search/
 
 parâmetros:
 
@@ -65,7 +65,7 @@ parâmetros:
 ## Eventos em Saúde
 ### Exportação
 
-**endpoint:** http://fi-admin.bvsalud.org/api/event/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/event/
 
 parâmetros:
 
@@ -74,7 +74,7 @@ parâmetros:
 * **offset** = registro inicial  
 
 ### Pesquisa
-**endpoint:** http://fi-admin.bvsalud.org/api/event/search/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/event/search/
 
 parâmetros:
 
@@ -84,7 +84,7 @@ parâmetros:
 * **lang** = idioma
 
 ### Próximos eventos
-**endpoint:** http://fi-admin.bvsalud.org/api/event/next/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/event/next/
 
 parâmetros:
 
@@ -94,7 +94,7 @@ parâmetros:
 ## Multimidia
 ### Exportação
 
-**endpoint:** http://fi-admin.bvsalud.org/api/multimedia/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/multimedia/
 
 parâmetros:
 
@@ -103,7 +103,7 @@ parâmetros:
 * **offset** = registro inicial  
 
 ### Pesquisa
-**endpoint:** http://fi-admin.bvsalud.org/api/multimedia/search/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/multimedia/search/
 
 parâmetros:
 
@@ -115,7 +115,7 @@ parâmetros:
 ## Recursos Educacionais Abertos
 ### Exportação
 
-**endpoint:** http://fi-admin.bvsalud.org/api/oer/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/oer/
 
 parâmetros:
 
@@ -127,7 +127,7 @@ parâmetros:
 * **CVSP_resource** = (True / False)
 
 ### Pesquisa
-**endpoint:** http://fi-admin.bvsalud.org/api/oer/search/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/oer/search/
 
 parâmetros:
 
