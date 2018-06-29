@@ -135,3 +135,23 @@ parâmetros:
 * **fq** = filtro
 * **start** = hit inicial
 * **lang** = idioma
+
+## Coleções
+### Lista
+
+**endpoint:** http://fi-admin.data.bvsalud.org/api/community/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros (0 para todos)
+
+**endpoint:** http://fi-admin.data.bvsalud.org/api/collection/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** =  quantidade de registros (0 para todos)
+* **community** =  ID da comunidade (coleção pai)
+* **lang** =  idioma de retorno dos metadados da coleção
+
