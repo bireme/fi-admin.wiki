@@ -137,7 +137,7 @@ parâmetros:
 * **lang** = idioma
 
 ## Coleções
-### Lista
+### Listar comunidades (coleção nível 0)
 
 **endpoint:** http://fi-admin.data.bvsalud.org/api/community/
 
@@ -145,6 +145,8 @@ parâmetros:
 
 * **format** = (xml / json)
 * **limit** =  quantidade de registros (0 para todos)
+
+### Listar coleções
 
 **endpoint:** http://fi-admin.data.bvsalud.org/api/collection/
 
