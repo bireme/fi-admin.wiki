@@ -13,6 +13,7 @@ parâmetros:
 * **LILACS_original_id** = identificador LILACS
 * **id** = identificador do registro no fi-admin
 * **indexed_database** = acrónimo da base de dados do campo "indexado em"
+* **collection** = identificador da coleção onde o registro foi classificado
 * **updated_time** = data de atualização do registro, usar **updated_time__gte** (maior que) ou **updated_time__lte** (menor que) e a data em formato AAAA-MM-DD
 
 Exs:
