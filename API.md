@@ -161,5 +161,5 @@ parâmetros:
 
 ### Listar países que possuem uma ou mais comunidades
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/get_country_list/
+**endpoint:** http://fi-admin.data.bvsalud.org/api/community/get_country_list/
 
