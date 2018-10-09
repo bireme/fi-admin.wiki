@@ -146,6 +146,7 @@ parâmetros:
 
 * **format** = (xml / json)
 * **limit** =  quantidade de registros (0 para todos)
+* **country** =  identificador do país ao qual a comunidade pertence
 
 ### Listar coleções
 
@@ -157,4 +158,8 @@ parâmetros:
 * **limit** =  quantidade de registros (0 para todos)
 * **community** =  ID da comunidade (coleção pai)
 * **lang** =  idioma de retorno dos metadados da coleção
+
+### Listar países que possuem uma ou mais comunidades
+
+**endpoint:** http://fi-admin.data.bvsalud.org/api/get_country_list/
 
