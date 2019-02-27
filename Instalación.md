@@ -1,6 +1,6 @@
 Los pasos abajo para la instalación del FI-ADMIN fueron probados bajo servidor Linux con Ubuntu 16.04 LTS.
 
-1. Instalación de los paquetes necesarios como root del servidor (python2.7 y apache2)
+### 1. Instalación de los paquetes necesarios como root del servidor (python2.7 y apache2)
 ```
 # apt-get install build-essential
 # apt-get install python-dev libxml2-dev libxslt1-dev zlib1g-dev
@@ -9,7 +9,7 @@ Los pasos abajo para la instalación del FI-ADMIN fueron probados bajo servidor 
 # apt-get install python-pip
 # apt-get install apache2 libapache2-mod-wsgi
 ```
-2. Creación del ambiente de ejecución del sistema (usuario normal del sistema)
+### 2. Creación del ambiente de ejecución del sistema (usuario normal del sistema)
 
 a. Crear estructura de directorio para el sistema (ej.  /home/fi-admin/)
 ```
@@ -43,7 +43,7 @@ user@server:/home/fi-admin/git/bireme/static$ ln -s /home/fi-admin/env/lib/pytho
 user@server:/home/fi-admin/git/bireme/static$ ln -s /home/fi-admin/env/lib/python2.7/site-packages/django/contrib/admin/static/admin/ admin
 ```
 
-3. Archivo de configuración WSGI
+### 3. Archivo de configuración WSGI
 
 a. Crear arquivo application.wsgi bajo el directorio inicial (ej. /home/fi-admin/) con la configuración abajo:
 ```
@@ -66,7 +66,7 @@ from django.core.wsgi import get_wsgi_application
 application = get_wsgi_application()
 ```
 
-4. Configuración del VirtualHost APACHE2
+### 4. Configuración del VirtualHost APACHE2
 ```
 <VirtualHost *:80>
     ServerName fi-admin.bvsalud.org
@@ -92,19 +92,15 @@ application = get_wsgi_application()
         Require all granted
         AllowOverride All
     </Directory>
-    ErrorLog "| /usr/local/httplog/bin/httplog /home/apache-logs/%Y-%m-%d+fi-admin-error.log 5M"
-    CustomLog "| /usr/local/httplog/bin/httplog /home/apache-logs/%Y-%m-%d+fi-admin-access.log" combined
 </VirtualHost>
 ```
+### 5. Configuración del FI-ADMIN
 
-
-5. Configuración del FI-ADMIN
-
-La configuración del FI-ADMIN (base de datos, etc) están ubicados en el archivo settings_local.py
+La configuración del FI-ADMIN (base de datos, etc) están ubicados en el archivo **settings_local.py**
 
 a. Crear archivo de configuración del sistema
 ```    
 user@server:/home/fi-admin$ cd git/bireme/fi-admin/
 user@server:/home/fi-admin/git/bireme/fi-admin$ cp settings_local.py-SAMPLE settings_local.py
 ```
-b. Configurar datos de acceso para la base de datos y otros ajustes necesarios.
+b. Configurar datos de acceso para la base de datos MySQL y otros ajustes necesarios.
