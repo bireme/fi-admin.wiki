@@ -59,9 +59,6 @@ sys.path.append(os.path.join(PROJECT_BASE, 'fi-admin'))
 
 os.environ['DJANGO_SETTINGS_MODULE'] = PROJECT_NAME+'.settings'
 
-#import django.core.handlers.wsgi
-#application = django.core.handlers.wsgi.WSGIHandler()
-
 from django.core.wsgi import get_wsgi_application
 application = get_wsgi_application()
 ```
