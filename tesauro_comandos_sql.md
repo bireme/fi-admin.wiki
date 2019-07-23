@@ -1,6 +1,17 @@
 [[Página anterior|https://github.com/bireme/fi-admin/wiki/tesauro]]
 
-* **Macaca mulatta** através da categoria hierárquica
+* **Pesquisa por termo** - Macaca mulatta no idioma português 
+<pre>
+select * from thesaurus_termlistdesc 
+where 
+    term_thesaurus='1' and
+    status='1' and
+    language_code='pt-br' and
+    concept_preferred_term='Y' and
+    term_string='Macaca mulatta'
+</pre>
+
+* Pesquisa por **categoria hierárquica**
 <pre>
 select * from thesaurus_termlistdesc 
 where 
