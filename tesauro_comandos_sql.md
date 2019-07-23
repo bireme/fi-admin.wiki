@@ -4,6 +4,7 @@
 <pre>
 select * from thesaurus_termlistdesc 
 where 
+    term_thesaurus='1' and
     status='1' and
     language_code='pt-br' and
     concept_preferred_term='Y' and
