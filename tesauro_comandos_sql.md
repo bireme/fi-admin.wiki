@@ -1,3 +1,5 @@
+[[Página anterior|https://github.com/bireme/fi-admin/wiki/tesauro]]
+
 * **Macaca mulatta** através da categoria hierárquica
 <pre>
 select * from thesaurus_termlistdesc 
