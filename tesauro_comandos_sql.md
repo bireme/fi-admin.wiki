@@ -8,7 +8,7 @@ where
     status='1' and
     language_code='pt-br' and
     concept_preferred_term='Y' and
-    term_string='Macaca mulatta'
+    binary term_string='Macaca mulatta'
 </pre>
 
 * Pesquisa por **categoria hierárquica**
