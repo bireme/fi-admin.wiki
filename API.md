@@ -177,7 +177,7 @@ parâmetros
 
 Ex.: 
 
-https://fi-admin.data.bvsalud.org/api/desc/thesaurus/?format=json&ths=1&decs_code=2
+https://fi-admin.bvsalud.org/api/desc/thesaurus/?format=json&ths=1&decs_code=2
 
 
 ### Exportação registro qualificador
@@ -192,6 +192,6 @@ parâmetros
 
 Ex.: 
 
-https://fi-admin.data.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
+https://fi-admin.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
 
 
