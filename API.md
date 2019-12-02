@@ -163,3 +163,35 @@ parâmetros:
 
 **endpoint:** http://fi-admin.data.bvsalud.org/api/community/get_country_list/
 
+## Tesauro
+
+### Exportação registro descritor
+
+**endpoint:** https://fi-admin.bvsalud.org/api/desc/thesaurus/
+
+parâmetros
+
+* **format** = (xml / json)
+* **ths** = Código do tesauro
+* **decs_code** = identificador do registro no tesauro
+
+Ex.: 
+
+https://fi-admin.bvsalud.org/api/desc/thesaurus/?format=json&ths=1&decs_code=2
+
+
+### Exportação registro qualificador
+
+**endpoint:** https://fi-admin.bvsalud.org/api/qualif/thesaurus/
+
+parâmetros
+
+* **format** = (xml / json)
+* **ths** = Código do tesauro
+* **decs_code** = identificador do registro no tesauro
+
+Ex.: 
+
+https://fi-admin.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
+
+
