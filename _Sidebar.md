@@ -1,6 +1,9 @@
 **Documentação**
 * [API](https://github.com/bireme/fi-admin/wiki/API)
 * [Permissões](https://github.com/bireme/fi-admin/wiki/Permiss%C3%B5es)
+* [Status e labels de registros bibliográficos](https://github.com/bireme/fi-admin/wiki/Status-e-labels-de-registros-bibliogr%C3%A1ficos-do-FI-Admin)
+
+
 * Reuniões
  * [Reunião legislação (26/08/2016)](https://github.com/bireme/fi-admin/wiki/Reuni%C3%A3o-26-08-2016)
  * [Reunião legislação (14/09/2016)](https://github.com/bireme/fi-admin/wiki/Reuni%C3%A3o-14-09-2016)
@@ -11,4 +14,3 @@
 
 * [Tesauro](https://github.com/bireme/fi-admin/wiki/tesauro)
 
-*[Status e labels de registros bibliográficos](https://github.com/bireme/fi-admin/wiki/Status-e-labels-de-registros-bibliogr%C3%A1ficos-do-FI-Admin)
