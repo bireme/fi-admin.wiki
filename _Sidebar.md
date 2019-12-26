@@ -10,3 +10,5 @@
  * [Reunião Processo de Controle de qualidade dos registros bibliográficos no FI-Admin (29/12/2016)](https://github.com/bireme/fi-admin/wiki/Reuni%C3%A3o-2-de-29-12-2016)
 
 * [Tesauro](https://github.com/bireme/fi-admin/wiki/tesauro)
+
+*[Status e labels de registros bibliográficos](https://github.com/bireme/fi-admin/wiki/Status-e-labels-de-registros-bibliogr%C3%A1ficos-do-FI-Admin)
