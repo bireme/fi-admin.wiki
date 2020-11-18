@@ -2,7 +2,7 @@
 ## Registros bibliográficos
 ### Exportação 
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/bibliographic/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/bibliographic/
 
 parâmetros:
 
@@ -18,18 +18,18 @@ parâmetros:
 
 Exs:
 
-http://fi-admin.data.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
+http://fi-admin-api.bvsalud.org/api/bibliographic/?status=0&format=isis_id&limit=10
 
-http://fi-admin.data.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
+http://fi-admin-api.bvsalud.org/api/bibliographic/?status=1&format=isis_id&limit=10&updated_time__gte=2016-01-01
 
-http://fi-admin.data.bvsalud.org/api/bibliographic/?format=isis_id&id=831835
+http://fi-admin-api.bvsalud.org/api/bibliographic/?format=isis_id&id=831835
 
-http://fi-admin.data.bvsalud.org/api/bibliographic/?format=isis_id&indexed_database=LILACS
+http://fi-admin-api.bvsalud.org/api/bibliographic/?format=isis_id&indexed_database=LILACS
 
 ## Revistas
 ### Exportação 
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/title/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/title/
 
 parâmetros:
 
@@ -39,13 +39,13 @@ parâmetros:
 
 Ex:
 
-http://fi-admin.data.bvsalud.org/api/title/?format=isis_id&limit=10
+http://fi-admin-api.bvsalud.org/api/title/?format=isis_id&limit=10
 
 
 ## Recursos de Internet
 ### Exportação 
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/resource/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/resource/
 
 parâmetros:
 
@@ -54,7 +54,7 @@ parâmetros:
 * **offset** = registro inicial 
 
 ### Pesquisa
-**endpoint:** http://fi-admin.data.bvsalud.org/api/resource/search/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/resource/search/
 
 parâmetros:
 
@@ -66,7 +66,7 @@ parâmetros:
 ## Eventos em Saúde
 ### Exportação
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/event/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/event/
 
 parâmetros:
 
@@ -75,7 +75,7 @@ parâmetros:
 * **offset** = registro inicial  
 
 ### Pesquisa
-**endpoint:** http://fi-admin.data.bvsalud.org/api/event/search/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/event/search/
 
 parâmetros:
 
@@ -85,7 +85,7 @@ parâmetros:
 * **lang** = idioma
 
 ### Próximos eventos
-**endpoint:** http://fi-admin.data.bvsalud.org/api/event/next/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/event/next/
 
 parâmetros:
 
@@ -95,7 +95,7 @@ parâmetros:
 ## Multimidia
 ### Exportação
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/multimedia/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/multimedia/
 
 parâmetros:
 
@@ -104,7 +104,7 @@ parâmetros:
 * **offset** = registro inicial  
 
 ### Pesquisa
-**endpoint:** http://fi-admin.data.bvsalud.org/api/multimedia/search/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/multimedia/search/
 
 parâmetros:
 
@@ -116,7 +116,7 @@ parâmetros:
 ## Recursos Educacionais Abertos
 ### Exportação
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/oer/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/oer/
 
 parâmetros:
 
@@ -128,7 +128,7 @@ parâmetros:
 * **CVSP_resource** = (True / False)
 
 ### Pesquisa
-**endpoint:** http://fi-admin.data.bvsalud.org/api/oer/search/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/oer/search/
 
 parâmetros:
 
@@ -140,7 +140,7 @@ parâmetros:
 ## Coleções
 ### Listar comunidades (coleção nível 0)
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/community/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/community/
 
 parâmetros:
 
@@ -150,7 +150,7 @@ parâmetros:
 
 ### Listar coleções
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/collection/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/collection/
 
 parâmetros:
 
@@ -161,13 +161,13 @@ parâmetros:
 
 ### Listar países que possuem uma ou mais comunidades
 
-**endpoint:** http://fi-admin.data.bvsalud.org/api/community/get_country_list/
+**endpoint:** http://fi-admin-api.bvsalud.org/api/community/get_country_list/
 
 ## Tesauro
 
 ### Exportação registro descritor
 
-**endpoint:** https://fi-admin.data.bvsalud.org/api/desc/thesaurus/
+**endpoint:** https://fi-admin-api.bvsalud.org/api/desc/thesaurus/
 
 parâmetros
 
@@ -177,12 +177,12 @@ parâmetros
 
 Ex.: 
 
-https://fi-admin.bvsalud.org/api/desc/thesaurus/?format=json&ths=1&decs_code=2
+https://fi-admin-api.bvsalud.org/api/desc/thesaurus/?format=json&ths=1&decs_code=2
 
 
 ### Exportação registro qualificador
 
-**endpoint:** https://fi-admin.data.bvsalud.org/api/qualif/thesaurus/
+**endpoint:** https://fi-admin-api.bvsalud.org/api/qualif/thesaurus/
 
 parâmetros
 
@@ -192,6 +192,6 @@ parâmetros
 
 Ex.: 
 
-https://fi-admin.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
+https://fi-admin-api.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
 
 
