@@ -137,6 +137,29 @@ parâmetros:
 * **start** = hit inicial
 * **lang** = idioma
 
+## Legislação
+### Exportação
+
+**endpoint:** http://fi-admin-api.bvsalud.org/api/leisref/
+
+parâmetros:
+
+* **format** = (xml / json)
+* **limit** = quantidade de registros (0 para todos)
+* **offset** = registro inicial
+* **collection** = identificador da coleção onde o registro foi classificado
+
+### Pesquisa
+**endpoint:** http://fi-admin-api.bvsalud.org/api/leisref/search/
+
+parâmetros:
+
+* **q** = busca
+* **fq** = filtro
+* **start** = hit inicial
+* **lang** = idioma
+
+
 ## Coleções
 ### Listar comunidades (coleção nível 0)
 
