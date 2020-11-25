@@ -102,6 +102,7 @@ parâmetros:
 * **format** = (xml / json)
 * **limit** =  quantidade de registros (0 para todos)
 * **offset** = registro inicial  
+* **collection** = identificador da coleção onde o registro foi classificado
 
 ### Pesquisa
 **endpoint:** http://fi-admin-api.bvsalud.org/api/multimedia/search/
