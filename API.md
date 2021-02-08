@@ -218,4 +218,8 @@ Ex.:
 
 https://fi-admin-api.bvsalud.org/api/qualif/thesaurus/?format=json&ths=1&decs_code=22004
 
+### Pesquisa
+
+**Documentação API busca:** http://wiki.reddes.bvsalud.org/index.php/Servi%C3%A7os_DeCS
+
 
