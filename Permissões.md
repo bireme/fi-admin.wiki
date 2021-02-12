@@ -22,3 +22,17 @@
 * Apagar registro fonte criados por ele quando não tem analítica
 
 
+# Módulo Legislação
+
+## Documentalista
+* Criar referências de legislação
+* Apagar referências de legislação criadas por ele
+* Editar referências de legislação criadas por ele e/ou por usuários do seu centro cooperante (com status de rascunho)
+* Publicar suas referência de legislação e/ou de usuários do seu centro cooperante
+* Não pode alterar referências de legislação já publicadas 
+
+## Editor
+* Criar referências de legislação
+* Apagar referências de legislação criadas por ele
+* Editar qualquer referências de legislação da base de dados
+* Alterar o status de qualquer referência de legislação da base de dados
