@@ -65,8 +65,11 @@ CREATE INDEX idx_django_admin_log_action_flag_object_id on django_admin_log(acti
 ### institution_institution
 
 CREATE INDEX idx_institution_name on institution_institution(name);
+
 CREATE INDEX idx_institution_acronym on institution_institution(acronym);
+
 CREATE INDEX idx_institution_unit_name on institution_unit(name);
+
 CREATE INDEX idx_institution_unit_acronym on institution_unit(acronym);
 
 ### thesaurus
