@@ -72,7 +72,7 @@ CREATE INDEX idx_institution_unit_name on institution_unit(name);
 
 CREATE INDEX idx_institution_unit_acronym on institution_unit(acronym);
 
-### thesaurus
+### thesaurus descriptors
 
 CREATE INDEX idx_thesaurus_thesaurus_identifierdesc_thesaurus_id on thesaurus_identifierdesc(thesaurus_id);
 
@@ -81,6 +81,16 @@ CREATE INDEX idx_thesaurus_treenumberslistdesc_tree_number on thesaurus_treenumb
 CREATE INDEX idx_thesaurus_identifierconceptlistdesc_preferred_concept on thesaurus_identifierconceptlistdesc(preferred_concept);
 
 CREATE INDEX idx_thesaurus_termlistdesc_three_fields on thesaurus_termlistdesc(term_thesaurus,concept_preferred_term,record_preferred_term);
+
+### thesaurus qualifiers
+
+CREATE INDEX idx_thesaurus_thesaurus_identifierqualif_thesaurus_id on thesaurus_identifierqualif(thesaurus_id);
+
+CREATE INDEX idx_thesaurus_treenumberslistqualif_tree_number on thesaurus_treenumberslistqualif(tree_number);
+
+CREATE INDEX idx_thesaurus_identifierconceptlistqualif_preferred_concept on thesaurus_identifierconceptlistqualif(preferred_concept);
+
+CREATE INDEX idx_thesaurus_termlistqualif_four_fields on thesaurus_termlistqualif(term_thesaurus,concept_preferred_term,record_preferred_term,entry_version);
 
 ### FULLTEXT INDEX
 
