@@ -69,6 +69,13 @@ CREATE INDEX idx_institution_acronym on institution_institution(acronym);
 CREATE INDEX idx_institution_unit_name on institution_unit(name);
 CREATE INDEX idx_institution_unit_acronym on institution_unit(acronym);
 
+### thesaurus
+
+CREATE INDEX idx_thesaurus_thesaurus_identifierdesc_thesaurus_id on thesaurus_identifierdesc(thesaurus_id);
+CREATE INDEX idx_thesaurus_treenumberslistdesc_tree_number on thesaurus_treenumberslistdesc(tree_number);
+CREATE INDEX idx_thesaurus_identifierconceptlistdesc_preferred_concept on thesaurus_identifierconceptlistdesc(preferred_concept);
+CREATE INDEX idx_thesaurus_termlistdesc_three_fields on thesaurus_termlistdesc(term_thesaurus,concept_preferred_term,record_preferred_term);
+
 ### FULLTEXT INDEX
 
 ALTER TABLE main_resource ADD FULLTEXT(title, link);
