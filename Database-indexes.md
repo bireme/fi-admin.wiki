@@ -54,6 +54,12 @@ CREATE INDEX idx_title_title_title on title_title(title)
 
 CREATE INDEX idx_title_title_shortened_title on title_title(shortened_title)
 
+CREATE INDEX idx_title_title_issn on title_title(issn)
+
+CREATE INDEX idx_title_indexrange_ids on title_indexrange(title_id, index_code_id)
+
+CREATE INDEX idx_title_titlevariance_other_title on title_titlevariance(title_id, type, issn)
+
 ### main_descriptor
 
 CREATE INDEX idx_main_descriptor_object_content_type_id on main_descriptor(object_id,content_type_id);
