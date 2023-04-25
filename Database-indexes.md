@@ -4,10 +4,6 @@ SHOW INDEX FROM ```<tablename>```
 
 CREATE INDEX idx_biblioref_reference_cooperative_center_code on biblioref_reference(cooperative_center_code);
  
-CREATE INDEX idx_biblioref_reference_id on biblioref_reference(id);
-
-CREATE INDEX idx_biblioref_reference_indexed_database_id on biblioref_reference_indexed_database(id);
- 
 CREATE INDEX idx_biblioref_reference_literature_type_treatment_level on biblioref_reference(literature_type,treatment_level);
  
 CREATE INDEX idx_biblioref_reference_status on biblioref_reference(status);
