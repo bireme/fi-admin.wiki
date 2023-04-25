@@ -25,23 +25,11 @@ CREATE INDEX idx_biblioref_referencesource_id on biblioref_referencesource(refer
 
 CREATE INDEX idx_biblioref_referencesource_title_serial on biblioref_referencesource(title_serial(60));
 
-### biblioref_referencealternateid
-
-CREATE INDEX idx_biblioref_referencealternateid_id on biblioref_referencealternateid(id);
- 
 ### biblioref_referenceanalytic
 
 CREATE INDEX idx_biblioref_referenceanalytic_id on biblioref_referenceanalytic(reference_ptr_id);
  
 CREATE INDEX idx_biblioref_referenceanalytic_source_id on biblioref_referenceanalytic(source_id);
- 
-### biblioref_referencecomplement
-
-CREATE INDEX idx_biblioref_referencecomplement_id on biblioref_referencecomplement(id);
-
-### biblioref_referencelocal
- 
-CREATE INDEX idx_biblioref_referencelocal_id on biblioref_referencelocal(id);
  
 
 ### title_title
