@@ -6,3 +6,6 @@
 |   1   |    Admitted    |   Publicado     |    Publicado    | sim |<br>
 |   2   |    Refused     |    Rechazado    |     Recusado    | não |<br>
 |   3   |    Deleted     |    Borrado      |    Apagado      | não |
+
+Descrição conforme o manual de descrição bibliográfica
+https://lilacs.bvsalud.org/guias-e-manuais/docs/metodologia-lilacs-manual-de-descricao-bibliografica/4-descricao-dos-campos-de-dados/775-status-do-registro/
