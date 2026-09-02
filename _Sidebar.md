@@ -1,5 +1,4 @@
 **Documentação**
-* [API](https://github.com/bireme/fi-admin/wiki/API)
 * [Permissões](https://github.com/bireme/fi-admin/wiki/Permiss%C3%B5es)
 * [Status e labels de registros bibliográficos](https://github.com/bireme/fi-admin/wiki/Status-e-labels-de-registros-bibliogr%C3%A1ficos-do-FI-Admin)
 
